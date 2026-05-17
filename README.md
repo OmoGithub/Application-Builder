@@ -25,3 +25,19 @@ This project is a cryptocurrency trading bot designed for high-growth strategies
    ```bash
    python main.py
    ```
+
+## WhatsApp Automation
+
+This bot can send trade notifications to WhatsApp using the Twilio API.
+
+### Setup WhatsApp
+
+1. Run the setup script:
+   ```bash
+   python src/utils/setup_whatsapp.py
+   ```
+2. Follow the prompts to enter your Twilio credentials and phone numbers.
+3. When running the bot, add the `--notify` flag to enable notifications:
+   ```bash
+   python main.py --mode live --notify
+   ```
